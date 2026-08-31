@@ -1,9 +1,9 @@
 
-Distance hit % formula for weapons using ammunition
+Distance hit % table for weapons using ammunition
 
 Current ordinary-arrow results
 With maxhitchance="90":
-<html><body>
+`<html><body>
 <!--StartFragment--><html><head></head><body>
 Distance skill | Accuracy at every legal range
 -- | --
@@ -15,5 +15,5 @@ Distance skill | Accuracy at every legal range
 
 </body></html><!--EndFragment-->
 </body>
-</html>
+</html>`
 
