@@ -80,7 +80,7 @@ Melee attacks can subsequently be reduced or blocked by both:
 * Shield defence
 * Armor
 
-## Example Armor/Def
+
 A character with skill 70, using an attack 46 weapon in balanced mode:
 `Base factor = (5 × 70 + 50) × 46
             = 18,400`
